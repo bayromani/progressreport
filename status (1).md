@@ -2,15 +2,15 @@
 
 #### Your name
 
-TODO
+Henry Sithisane
 
 #### Your section leader's name
 
-TODO
+Bao Huynh
 
 #### Project title
 
-TODO
+Pong (Default Project) with Curtis and Calvin
 
 ***
 
@@ -18,12 +18,12 @@ Short answers for the below questions suffice. If you want to alter your plan fo
 
 #### What have you done for your project so far?
 
-TODO
+We have LOVE framework, and Lua installed, and we have a plan for what we're gonna record and say.
 
 #### What have you not done for your project yet?
 
-TODO
+We haven't actually recorded yet, and we're still working on the code.
 
 #### What problems, if any, have you encountered?
 
-TODO
+Understanding Lua as if I were coding in Python.
